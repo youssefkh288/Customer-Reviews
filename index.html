@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Review Carousel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>People Reviews</h1>
+      <button id="toggle-mode">🌙</button>
+    </header>
+    <div class="review-card" id="review-card">
+      <img id="person-img" src="" alt="profile picture" />
+      <h2 id="author"></h2>
+      <h4 id="job"></h4>
+      <div id="stars"></div>
+      <p id="info"></p>
+      <div class="btn-group">
+        <button class="prev-btn">⟨</button>
+        <button class="next-btn">⟩</button>
+        <button class="random-btn">🎲</button>
+      </div>
+      <button id="add-review-btn">Add Your Review</button>
+    </div>
+  </div>
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <h2>Add Your Review</h2>
+      <input type="text" id="new-name" placeholder="Your Name">
+      <input type="text" id="new-job" placeholder="Your Job">
+      <input type="url" id="new-img" placeholder="Image URL">
+      <textarea id="new-text" placeholder="Your Review"></textarea>
+      <select id="new-stars">
+        <option value="5">★★★★★</option>
+        <option value="4">★★★★</option>
+        <option value="3">★★★</option>
+        <option value="2">★★</option>
+        <option value="1">★</option>
+      </select>
+      <button id="submit-review">Submit</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
